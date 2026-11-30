@@ -1,0 +1,5 @@
+# Recovery signers: the only signers who may change allowed_recovery_signers or allowed_policy_signers
+
+@peterkaminski/yubikey-policy namespaces="git" sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIA4OjA5/arj4BQCz/6IAOfPHjvvFelprdRnKkiDCEGEWAAAACnNzaDpwb2xpY3k=
+
+@peterkaminski/syncretia-2-se namespaces="git" sk-ecdsa-sha2-nistp256@openssh.com AAAAInNrLWVjZHNhLXNoYTItbmlzdHAyNTZAb3BlbnNzaC5jb20AAAAIbmlzdHAyNTYAAABBBBg8uLuXDeGPD0fH5PbhMhGbs4rCsT3iZwHa4g1oEdT8TrJoxtslp96n9EfTScPauSBuZvwMjAkTqELABi0grzAAAAAEc3NoOg==

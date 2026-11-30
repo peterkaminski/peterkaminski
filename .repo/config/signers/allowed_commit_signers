@@ -1,0 +1,7 @@
+# Commit signers: for any commit; every recovery, policy and main signer is listed here too
+
+@peterkaminski/yubikey-policy namespaces="git" sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIA4OjA5/arj4BQCz/6IAOfPHjvvFelprdRnKkiDCEGEWAAAACnNzaDpwb2xpY3k=
+
+@peterkaminski/yubikey namespaces="git" sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIGddFwrsNIib710rMf/92symX1I5zOpw/wxMRWfjpANKAAAAD3NzaDpnaXQtc2lnbmluZw==
+
+@peterkaminski/syncretia-2-se namespaces="git" sk-ecdsa-sha2-nistp256@openssh.com AAAAInNrLWVjZHNhLXNoYTItbmlzdHAyNTZAb3BlbnNzaC5jb20AAAAIbmlzdHAyNTYAAABBBBg8uLuXDeGPD0fH5PbhMhGbs4rCsT3iZwHa4g1oEdT8TrJoxtslp96n9EfTScPauSBuZvwMjAkTqELABi0grzAAAAAEc3NoOg==
